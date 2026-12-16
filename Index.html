@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ribosomes Diagnostics | Clinical Analyzers, Reagents &amp; Lab Solutions</title>
+  <meta name="description" content="Ribosomes Diagnostics supplies hematology, clinical chemistry, immunology, ELISA, electrolyte, and coagulation analyzers and diagnostic reagents across Panvel, Navi Mumbai, and Maharashtra." />
+  <style>
+    :root {
+      --bg: #f3f7fa;
+      --surface: #ffffff;
+      --surface-alt: #eaf1f6;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #d6e2ec;
+      --primary: #0b5c8e;
+      --primary-dark: #073d60;
+      --accent: #0f9d8a;
+      --accent-soft: #ccfbf1;
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+      --shadow-hover: 0 18px 36px rgba(11, 92, 142, 0.13);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Top Bar */
+    .topbar {
+      background: var(--primary-dark);
+      color: #e2e8f0;
+      font-size: 0.84rem;
+      padding: 8px 0;
+    }
+
+    .topbar-inner {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .topbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      align-items: center;
+    }
+
+    /* Header */
+    header.site-header {
+      position: sticky;
+      top: 0;
+      z-index: 40;
+      background: rgba(255, 255, 255, 0.96);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .nav-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 70px;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-weight: 800;
+      font-size: 1.2rem;
+      color: var(--primary-dark);
+      letter-spacing: -0.02em;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: 11px;
+      background: linear-gradient(135deg, var(--primary), var(--accent));
+      display: grid;
+      place-items: center;
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.95rem;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .nav-links a:hover { color: var(--primary); }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: transform 0.15s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+
+    .btn:active { transform: scale(0.99); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--primary), #1274b0);
+      color: #fff;
+      box-shadow: 0 8px 18px rgba(11, 92, 142, 0.2);
+    }
+
+    .btn-primary:hover { box-shadow: var(--shadow-hover); }
+
+    .btn-accent {
+      background: var(--accent);
+      color: #fff;
+    }
+
+    .btn-accent:hover { background: #0c7f70; }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--ink);
+      border-color: var(--line);
+    }
+
+    .btn-outline:hover { border-color: var(--primary); color: var(--primary); }
+
+    .btn-sm { padding: 7px 12px; font-size: 0.82rem; border-radius: 8px; }
+
+    /* Hero */
+    .hero {
+      padding: 42px 0 34px;
+      background: linear-gradient(180deg, #e4eff7 0%, var(--bg) 100%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 26px;
+      align-items: center;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-soft);
+      color: #0c7f70;
+      font-weight: 700;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 6px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+
+    h1 {
+      font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+      line-height: 1.15;
+      letter-spacing: -0.025em;
+      margin-bottom: 14px;
+    }
+
+    h1 span { color: var(--primary); }
+
+    .hero-copy {
+      color: var(--muted);
+      font-size: 1rem;
+      margin-bottom: 20px;
+      max-width: 62ch;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 24px;
+    }
+
+    .kpi-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+    }
+
+    .kpi-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 13px;
+    }
+
+    .kpi-val { font-size: 1.35rem; font-weight: 800; color: var(--primary-dark); }
+    .kpi-lbl { font-size: 0.76rem; color: var(--muted); margin-top: 2px; }
+
+    /* Hub Card */
+    .hub-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: var(--shadow);
+    }
+
+    .hub-box {
+      background: var(--surface-alt);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 14px;
+      margin: 14px 0 16px;
+      font-size: 0.88rem;
+      color: #334155;
+    }
+
+    .hub-box strong { display: block; color: var(--ink); margin-bottom: 4px; }
+
+    /* Catalog Section */
+    section.block { padding: 46px 0; }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); letter-spacing: -0.02em; }
+    .section-sub { color: var(--muted); font-size: 0.95rem; margin-top: 4px; max-width: 60ch; }
+
+    .controls-bar {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .filter-btn {
+      padding: 8px 14px;
+      border-radius: 999px;
+      border: 1px solid var(--line);
+      background: #fff;
+      color: var(--muted);
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .filter-btn.active, .filter-btn:hover {
+      background: var(--primary);
+      color: #fff;
+      border-color: var(--primary);
+    }
+
+    .search-box {
+      min-width: 240px;
+      padding: 9px 13px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      background: #fff;
+      font-size: 0.88rem;
+      color: var(--ink);
+    }
+
+    /* Compare Banner */
+    .compare-bar {
+      display: none;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      background: #e0f2fe;
+      border: 1px solid #bae6fd;
+      border-radius: var(--radius-md);
+      padding: 12px 16px;
+      margin-bottom: 20px;
+    }
+
+    .compare-bar.active { display: flex; }
+
+    /* Product Grid */
+    .products-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .product-card {
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+      box-shadow: 0 6px 18px rgba(15, 23, 42, 0.04);
+      transition: transform 0.18s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .product-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-hover);
+      border-color: #7dd3fc;
+    }
+
+    .product-visual {
+      background: linear-gradient(180deg, #f8fbfd 0%, #eaf2f8 100%);
+      border: 1px solid #dce7f0;
+      border-radius: 12px;
+      height: 138px;
+      display: grid;
+      place-items: center;
+      padding: 10px;
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .cat-tag {
+      font-size: 0.73rem;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 999px;
+      background: #eff6ff;
+      color: var(--primary-dark);
+    }
+
+    .brand-tag {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--muted);
+    }
+
+    .product-card h3 { font-size: 1.08rem; margin-bottom: 6px; color: var(--ink); }
+    .product-card p { font-size: 0.87rem; color: var(--muted); margin-bottom: 10px; }
+
+    .spec-list {
+      list-style: none;
+      font-size: 0.81rem;
+      color: #334155;
+      border-top: 1px dashed var(--line);
+      padding-top: 10px;
+      display: grid;
+      gap: 4px;
+    }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .compare-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: #334155;
+      cursor: pointer;
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(15, 23, 42, 0.56);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      z-index: 60;
+    }
+
+    .modal-backdrop.open { display: flex; }
+
+    .modal-box {
+      background: #fff;
+      border-radius: var(--radius-lg);
+      max-width: 680px;
+      width: 100%;
+      padding: 24px;
+      max-height: 90vh;
+      overflow-y: auto;
+      box-shadow: 0 24px 50px rgba(15, 23, 42, 0.25);
+    }
+
+    .modal-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+
+    .close-btn {
+      background: #f1f5f9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      cursor: pointer;
+    }
+
+    .form-row { margin-bottom: 13px; }
+    .form-row label { display: block; font-size: 0.85rem; font-weight: 600; margin-bottom: 5px; }
+    .form-row input, .form-row select, .form-row textarea {
+      width: 100%;
+      padding: 9px 12px;
+      border-radius: 10px;
+      border: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+
+    .rfq-box {
+      background: #0f172a;
+      color: #e2e8f0;
+      padding: 13px;
+      border-radius: 12px;
+      font-size: 0.82rem;
+      white-space: pre-wrap;
+      margin-top: 12px;
+    }
+
+    table.cmp-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.86rem;
+    }
+
+    table.cmp-table th, table.cmp-table td {
+      border: 1px solid var(--line);
+      padding: 9px 10px;
+      text-align: left;
+    }
+
+    table.cmp-table th { background: var(--surface-alt); color: var(--primary-dark); }
+
+    /* Footer */
+    footer {
+      background: var(--primary-dark);
+      color: #cbd5e1;
+      padding: 38px 0 22px;
+      margin-top: 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.3fr 1fr 1fr;
+      gap: 24px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    footer h4 { color: #fff; font-size: 0.95rem; margin-bottom: 10px; }
+    footer p, footer a { font-size: 0.85rem; color: #cbd5e1; display: block; margin-bottom: 6px; }
+
+    .footer-bottom {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      padding-top: 16px;
+      font-size: 0.8rem;
+      color: #94a3b8;
+    }
+
+    @media (max-width: 920px) {
+      .hero-grid, .products-grid, .footer-grid { grid-template-columns: 1fr; }
+      .kpi-strip { grid-template-columns: repeat(2, 1fr); }
+      .nav-links { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-group">
+        <span>📞 +91 773 889 5976 / +91 865 219 5519</span>
+        <span>✉️ admin@ribosomesdiagnostics.com</span>
+      </div>
+      <div class="topbar-group">
+        <span>📍 Panvel, Navi Mumbai (Raigad, Maharashtra)</span>
+        <span>🕒 24 / 7 / 365 Support</span>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#top">
+        <span class="brand-mark">RD</span>
+        <span>Ribosomes Diagnostics</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#catalog">Analyzers</a>
+        <a href="#about">About &amp; Service</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="btn btn-primary btn-sm" type="button" onclick="openRfq('General Lab Equipment & Reagent Quote')">Request Quote</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Clinical Diagnostics &amp; Pathology Lab Supply</span>
+          <h1>Precision Diagnostic <span>Analyzers &amp; Reagents</span> for Modern Labs</h1>
+          <p class="hero-copy">
+            Ribosomes Diagnostics supplies hematology, clinical chemistry, immunology, ELISA, electrolyte, and coagulation analyzers along with compatible lab reagents across Panvel, Navi Mumbai, Raigad, and Maharashtra.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#catalog">Browse 14 Analyzers</a>
+            <button class="btn btn-outline" type="button" onclick="openRfq('On-Site Demo & Calibration Request')">Book Lab Demo</button>
+          </div>
+          <div class="kpi-strip">
+            <div class="kpi-card">
+              <div class="kpi-val">2020</div>
+              <div class="kpi-lbl">Established (Panvel)</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">14+</div>
+              <div class="kpi-lbl">Featured Systems</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">6</div>
+              <div class="kpi-lbl">Diagnostic Lines</div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-val">24/7</div>
+              <div class="kpi-lbl">Service Desk</div>
+            </div>
+          </div>
+        </div>
+
+        <aside id="about" class="hub-card">
+          <strong>Authorized IVD &amp; Lab Support Hub</strong>
+          <p style="font-size:0.88rem;color:var(--muted);margin-top:6px;">
+            Backed by domain expertise in diagnostic instrumentation, quality control, and timely field support for diagnostic centers and hospitals.
+          </p>
+          <div class="hub-box">
+            <strong>Regional Office — Panvel, Navi Mumbai</strong>
+            Shop No-1 &amp; 2, Building-Gopal Krishna Vichumbe, Raigad, Navi Mumbai, Panvel - 410206, Maharashtra, India
+          </div>
+          <button class="btn btn-accent" type="button" style="width:100%;" onclick="openRfq('Reagent & AMC Support')">Inquire on Reagents &amp; AMC</button>
+        </aside>
+      </div>
+    </section>
+
+    <section id="catalog" class="block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Interactive Diagnostic Analyzer Catalog</h2>
+            <p class="section-sub">Filter by category, search by model or brand, compare up to 3 instruments, or generate a direct quote.</p>
+          </div>
+        </div>
+
+        <div class="controls-bar">
+          <div class="filter-bar" role="tablist" aria-label="Analyzer categories">
+            <button class="filter-btn active" type="button" data-cat="All">All (14)</button>
+            <button class="filter-btn" type="button" data-cat="Hematology">Hematology (4)</button>
+            <button class="filter-btn" type="button" data-cat="Biochemistry">Biochemistry (5)</button>
+            <button class="filter-btn" type="button" data-cat="Immunology & ELISA">Immunology &amp; ELISA (2)</button>
+            <button class="filter-btn" type="button" data-cat="Electrolyte & Coagulation">Electrolyte &amp; Coagulation (3)</button>
+          </div>
+          <input id="searchInput" class="search-box" type="search" placeholder="Search model, brand, or test..." oninput="renderCatalog()" />
+        </div>
+
+        <div id="compareBar" class="compare-bar">
+          <span id="compareText" style="font-size:0.88rem;font-weight:600;color:#073d60;">0 analyzers selected for comparison</span>
+          <div style="display:flex;gap:8px;">
+            <button class="btn btn-primary btn-sm" type="button" onclick="openCompareModal()">Compare Selected</button>
+            <button class="btn btn-outline btn-sm" type="button" onclick="clearCompare()">Clear</button>
+          </div>
+        </div>
+
+        <div id="productsGrid" class="products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Ribosomes Diagnostics</h4>
+          <p>Diagnostic analyzers, clinical chemistry &amp; hematology systems, ELISA/CLIA, electrolytes, coagulation, and lab reagents.</p>
+          <p>Email: admin@ribosomesdiagnostics.com</p>
+          <p>Phone: +91 773 889 5976 / +91 865 219 5519</p>
+        </div>
+        <div>
+          <h4>Address &amp; Hours</h4>
+          <p>Shop No-1 &amp; 2, Building-Gopal Krishna Vichumbe, Raigad, Navi Mumbai, Panvel - 410206, Maharashtra</p>
+          <p>Hours: 24 / 7 / 365</p>
+        </div>
+        <div>
+          <h4>Quick Actions</h4>
+          <a href="#catalog">Browse Analyzer Catalog</a>
+          <a href="javascript:void(0)" onclick="openRfq('New Lab Setup Consultation')">New Lab Setup Quote</a>
+          <a href="javascript:void(0)" onclick="openRfq('Reagent Supply Inquiry')">Order Reagents</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Ribosomes Diagnostics. All Rights Reserved.</span>
+        <span>Panvel · Navi Mumbai · Maharashtra</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- RFQ Modal -->
+  <div class="modal-backdrop" id="rfqModal" role="dialog" aria-modal="true" aria-labelledby="rfqTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3 id="rfqTitle">Request Quotation / Lab Demo</h3>
+        <button class="close-btn" type="button" onclick="closeModal('rfqModal')" aria-label="Close">×</button>
+      </div>
+      <form id="rfqForm" onsubmit="submitRfq(event)">
+        <div class="form-row">
+          <label for="rfqModel">Analyzer / Requirement</label>
+          <input id="rfqModel" type="text" required />
+        </div>
+        <div class="form-row">
+          <label for="rfqLab">Lab / Hospital Name &amp; City</label>
+          <input id="rfqLab" type="text" placeholder="e.g., Sunrise Pathology Lab, Panvel" required />
+        </div>
+        <div class="form-row">
+          <label for="rfqPhone">Contact Name &amp; Phone</label>
+          <input id="rfqPhone" type="text" placeholder="e.g., Dr. Kulkarni · +91..." required />
+        </div>
+        <div class="form-row">
+          <label for="rfqVolume">Daily Sample Load / Notes</label>
+          <textarea id="rfqVolume" rows="2" placeholder="Approximate daily samples, demo date, or reagent needs..."></textarea>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;">
+          <button type="submit" class="btn btn-primary">Generate RFQ Summary</button>
+          <a id="rfqWa" class="btn btn-accent" target="_blank" rel="noopener">Send via WhatsApp</a>
+        </div>
+      </form>
+      <div id="rfqOutput" class="rfq-box" style="display:none;"></div>
+    </div>
+  </div>
+
+  <!-- Compare Modal -->
+  <div class="modal-backdrop" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="cmpTitle">
+    <div class="modal-box">
+      <div class="modal-top">
+        <h3 id="cmpTitle">Side-by-Side Analyzer Comparison</h3>
+        <button class="close-btn" type="button" onclick="closeModal('compareModal')" aria-label="Close">×</button>
+      </div>
+      <div id="compareTableWrap"></div>
+    </div>
+  </div>
+
+  <script>
+    const PRODUCTS = [
+      { id: "nk-1301", name: "NK 1301", cat: "Hematology", brand: "Nihon Kohden", mode: "3-Part Automated", throughput: "Up to 60 tests/hr", method: "DynaHelix Flow &amp; QC Westgard", labFit: "Small–Medium Labs", desc: "3-part hematology analyzer with Smart ColoRerun Assist, Westgard QC rules, and DynaHelix Flow precision." },
+      { id: "mek-1301", name: "MEK 1301", cat: "Hematology", brand: "Nihon Kohden", mode: "Automated Hematology", throughput: "High precision CBC", method: "DynaHelix Flow stream", labFit: "Diagnostic Centers", desc: "Automated hematology analyzer utilizing DynaHelix Flow technology for consistent blood cell counts." },
+      { id: "bc-5140", name: "BC-5140", cat: "Hematology", brand: "Mindray / Partner Line", mode: "5-Part Automated", throughput: "60 samples/hr", method: "Tri-angle laser scatter + flow cytometry", labFit: "Medium–High Volume Labs", desc: "5-part differential hematology system engineered for comprehensive white blood cell profiling and compact lab footprints." },
+      { id: "mispa-hx88", name: "Mispa HX 88", cat: "Hematology", brand: "Agappe", mode: "5-Part Automated", throughput: "60–80 tests/hr", method: "Optical &amp; impedance profiling", labFit: "Hospitals &amp; Reference Labs", desc: "5-part hematology analyzer built for reliable differential reporting and daily pathology throughput." },
+      { id: "mispa-viva", name: "Mispa Viva", cat: "Biochemistry", brand: "Agappe", mode: "Semi-Automated", throughput: "Fast turnaround", method: "Clinical chemistry photometer", labFit: "Starter &amp; Satellite Labs", desc: "Semi-automated clinical chemistry analyzer designed for accuracy, low maintenance, and intuitive operation." },
+      { id: "mispa-plus", name: "Mispa Plus", cat: "Biochemistry", brand: "Agappe", mode: "Semi-Automated", throughput: "Routine chemistries", method: "Absorbance &amp; endpoint/kinetic assays", labFit: "Routine Pathology Labs", desc: "Dependable semi-automated biochemistry analyzer supporting routine liver, kidney, lipid, and metabolic panels." },
+      { id: "mispa-nano-plus", name: "Mispa Nano Plus", cat: "Biochemistry", brand: "Agappe", mode: "Semi-Automated", throughput: "Compact benchtop", method: "Multi-wavelength photometry", labFit: "Clinics &amp; Small Labs", desc: "Compact semi-automated clinical chemistry system suited for space-conscious laboratories." },
+      { id: "mispa-cxl-pro", name: "Mispa CXL Pro Plus", cat: "Biochemistry", brand: "Agappe", mode: "Fully Automated", throughput: "High-throughput chemistry", method: "Random access clinical chemistry", labFit: "Mid–Large Diagnostic Labs", desc: "Fully automated biochemistry analyzer offering streamlined reagent handling and continuous sample processing." },
+      { id: "mispa-cx4", name: "Mispa CX4", cat: "Biochemistry", brand: "Agappe", mode: "Fully Automated", throughput: "Automated benchtop", method: "Discrete clinical chemistry", labFit: "Growing Pathology Labs", desc: "Automated clinical chemistry analyzer delivering consistent throughput with reduced manual intervention." },
+      { id: "adx-autochem-200", name: "ADX-AUTOCHEM-200", cat: "Biochemistry", brand: "Athenese-DX", mode: "Fully Automated", throughput: "Up to 200 tests/hr", method: "Automated discrete chemistry", labFit: "Busy Labs &amp; Nursing Homes", desc: "Fully automated chemistry analyzer built for steady daily biochemistry panels and reliable calibration." },
+      { id: "mispa-i200", name: "MISPA i200", cat: "Immunology & ELISA", brand: "Agappe", mode: "Automated Immunoassay", throughput: "Quantitative immunology", method: "Nephelometry / immunoassay", labFit: "Specialty &amp; Hormone/Cardiac Labs", desc: "Dedicated immunology analyzer supporting high-demand specialty and quantitative diagnostic assays." },
+      { id: "adx-elisa-reader", name: "ADX ELISA Reader", cat: "Immunology & ELISA", brand: "Athenese-DX", mode: "Microplate Reader", throughput: "Multi-well ELISA readouts", method: "Optical absorbance microplate", labFit: "Serology, Infectious &amp; Screening Labs", desc: "ELISA microplate reader designed for accurate antibody, antigen, and screening test measurements." },
+      { id: "biolyte-2000", name: "Biolyte 2000 ISE", cat: "Electrolyte & Coagulation", brand: "Biolyte / Partner Line", mode: "Electrolyte Analyzer", throughput: "Rapid Na/K/Cl/iCa readouts", method: "Ion-Selective Electrode (ISE)", labFit: "Emergency, ICU &amp; Multi-Specialty Labs", desc: "Electrolyte analyzer delivering fast serum/plasma/urine electrolyte measurements for critical care and routine panels." },
+      { id: "mispa-clog", name: "Mispa Clog", cat: "Electrolyte & Coagulation", brand: "Agappe", mode: "Coagulation Analyzer", throughput: "PT / APTT / Fibrinogen", method: "Clotting / optical-mechanical assay", labFit: "Hospitals &amp; Coagulation Units", desc: "Coagulation analyzer supporting hemostasis and bleeding/clotting profile testing." }
+    ];
+
+    let activeCat = "All";
+    let selectedCompare = [];
+
+    function svgThumb(p) {
+      return `
+        <svg width="168" height="104" viewBox="0 0 168 104" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="18" y="16" width="132" height="72" rx="10" fill="#ffffff" stroke="#0b5c8e" stroke-width="2"/>
+          <rect x="28" y="26" width="64" height="34" rx="5" fill="#e0f2fe" stroke="#7dd3fc"/>
+          <polyline points="34,47 46,38 58,51 72,34 84,43" stroke="#0b5c8e" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+          <rect x="100" y="26" width="40" height="14" rx="4" fill="#0f9d8a" opacity="0.18"/>
+          <circle cx="110" cy="33" r="3" fill="#0f9d8a"/>
+          <rect x="100" y="46" width="40" height="14" rx="4" fill="#f1f5f9" stroke="#cbd5e1"/>
+          <rect x="28" y="67" width="112" height="12" rx="4" fill="#f1f5f9"/>
+          <text x="84" y="76" text-anchor="middle" fill="#073d60" font-size="8" font-weight="700" font-family="sans-serif">${p.name}</text>
+        </svg>
+      `;
+    }
+
+    function renderCatalog() {
+      const q = (document.getElementById("searchInput").value || "").trim().toLowerCase();
+      const filtered = PRODUCTS.filter(p => {
+        const catOk = activeCat === "All" || p.cat === activeCat;
+        const qOk = !q || `${p.name} ${p.cat} ${p.brand} ${p.mode} ${p.desc}`.toLowerCase().includes(q);
+        return catOk && qOk;
+      });
+
+      const grid = document.getElementById("productsGrid");
+      if (!filtered.length) {
+        grid.innerHTML = `<p style="color:var(--muted);">No analyzers match your current filter. Try clearing search or selecting "All".</p>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(p => {
+        const checked = selectedCompare.includes(p.id) ? "checked" : "";
+        return `
+          <article class="product-card">
+            <div>
+              <div class="product-visual">${svgThumb(p)}</div>
+              <div class="meta-row" style="margin-top:12px;">
+                <span class="cat-tag">${p.cat}</span>
+                <span class="brand-tag">${p.brand} · ${p.mode}</span>
+              </div>
+              <h3>${p.name}</h3>
+              <p>${p.desc}</p>
+              <ul class="spec-list">
+                <li><strong>Throughput:</strong> ${p.throughput}</li>
+                <li><strong>Principle:</strong> ${p.method}</li>
+                <li><strong>Best For:</strong> ${p.labFit}</li>
+              </ul>
+            </div>
+            <div class="card-footer">
+              <button class="btn btn-primary btn-sm" type="button" onclick="openRfq('${p.name} (${p.cat})')">Request Quote</button>
+              <label class="compare-check">
+                <input type="checkbox" ${checked} onchange="toggleCompare('${p.id}', this.checked)" />
+                Compare
+              </label>
+            </div>
+          </article>
+        `;
+      }).join("");
+    }
+
+    document.querySelectorAll(".filter-btn").forEach(btn => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeCat = btn.dataset.cat;
+        renderCatalog();
+      });
+    });
+
+    function toggleCompare(id, isChecked) {
+      if (isChecked) {
+        if (selectedCompare.length >= 3) {
+          alert("You can compare up to 3 analyzers at a time.");
+          renderCatalog();
+          return;
+        }
+        if (!selectedCompare.includes(id)) selectedCompare.push(id);
+      } else {
+        selectedCompare = selectedCompare.filter(item => item !== id);
+      }
+      updateCompareBar();
+    }
+
+    function clearCompare() {
+      selectedCompare = [];
+      updateCompareBar();
+      renderCatalog();
+    }
+
+    function updateCompareBar() {
+      const bar = document.getElementById("compareBar");
+      const txt = document.getElementById("compareText");
+      if (selectedCompare.length > 0) {
+        bar.classList.add("active");
+        txt.textContent = `${selectedCompare.length} of 3 analyzers selected for side-by-side comparison`;
+      } else {
+        bar.classList.remove("active");
+      }
+    }
+
+    function openCompareModal() {
+      const items = PRODUCTS.filter(p => selectedCompare.includes(p.id));
+      if (items.length < 2) {
+        alert("Select at least 2 analyzers to compare side by side.");
+        return;
+      }
+      const cols = items.map(i => `<th>${i.name}<br><span style="font-weight:500;color:#475569;font-size:0.78rem;">${i.brand}</span></th>`).join("");
+      const row = (label, fn) => `<tr><td><strong>${label}</strong></td>${items.map(i => `<td>${fn(i)}</td>`).join("")}</tr>`;
+
+      document.getElementById("compareTableWrap").innerHTML = `
+        <div style="overflow-x:auto;">
+          <table class="cmp-table">
+            <thead><tr><th>Specification</th>${cols}</tr></thead>
+            <tbody>
+              ${row("Category", i => i.cat)}
+              ${row("Automation / Type", i => i.mode)}
+              ${row("Throughput", i => i.throughput)}
+              ${row("Methodology", i => i.method)}
+              ${row("Ideal Lab Fit", i => i.labFit)}
+              ${row("Quote", i => `<button class="btn btn-primary btn-sm" type="button" onclick="closeModal('compareModal');openRfq('${i.name}')">Get Quote</button>`)}
+            </tbody>
+          </table>
+        </div>
+      `;
+      document.getElementById("compareModal").classList.add("open");
+    }
+
+    function openRfq(modelName) {
+      document.getElementById("rfqModel").value = modelName;
+      document.getElementById("rfqOutput").style.display = "none";
+      syncRfqWhatsApp();
+      document.getElementById("rfqModal").classList.add("open");
+    }
+
+    function closeModal(id) {
+      document.getElementById(id).classList.remove("open");
+    }
+
+    function syncRfqWhatsApp() {
+      const model = document.getElementById("rfqModel").value || "Lab Analyzer";
+      const lab = document.getElementById("rfqLab").value || "Pathology Lab Inquiry";
+      const notes = document.getElementById("rfqVolume").value || "Requesting pricing, specs & demo availability.";
+      const msg = encodeURIComponent(`Hello Ribosomes Diagnostics,\nItem: ${model}\nLab/City: ${lab}\nDetails: ${notes}`);
+      document.getElementById("rfqWa").href = `https://wa.me/917738895976?text=${msg}`;
+    }
+
+    ["rfqModel", "rfqLab", "rfqVolume"].forEach(id => {
+      document.getElementById(id).addEventListener("input", syncRfqWhatsApp);
+    });
+
+    function submitRfq(e) {
+      e.preventDefault();
+      syncRfqWhatsApp();
+      const ref = "RD-" + Math.floor(100000 + Math.random() * 900000);
+      const model = document.getElementById("rfqModel").value;
+      const lab = document.getElementById("rfqLab").value;
+      const contact = document.getElementById("rfqPhone").value;
+      const notes = document.getElementById("rfqVolume").value || "Standard quote & installation details";
+      const out = document.getElementById("rfqOutput");
+      out.style.display = "block";
+      out.textContent =
+`RIBOSOMES DIAGNOSTICS — RFQ SUMMARY
+-----------------------------------
+Reference : ${ref}
+Item      : ${model}
+Lab / City: ${lab}
+Contact   : ${contact}
+Notes     : ${notes}
+Office    : Panvel, Navi Mumbai, Maharashtra
+Support   : admin@ribosomesdiagnostics.com | +91 773 889 5976`;
+    }
+
+    renderCatalog();
+    syncRfqWhatsApp();
+  </script>
+</body>
+</html>
